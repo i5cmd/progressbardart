@@ -14,7 +14,7 @@ void createProgressBar(int x, int y, int pz) {
       stdout.write(cyan("█"));
     }
     else {
-      stdout.write("█");
+      stdout.write("░");
     }
   }
   stdout.write(" ⌡ ${rp}%");
