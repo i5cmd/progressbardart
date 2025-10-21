@@ -1,0 +1,21 @@
+{
+  "roots": [
+    "progress_bar"
+  ],
+  "packages": [
+    {
+      "name": "progress_bar",
+      "version": "1.0.0",
+      "dependencies": [
+        "ansicolor"
+      ],
+      "devDependencies": []
+    },
+    {
+      "name": "ansicolor",
+      "version": "2.0.3",
+      "dependencies": []
+    }
+  ],
+  "configVersion": 1
+}
